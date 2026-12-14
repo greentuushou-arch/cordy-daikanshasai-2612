@@ -125,6 +125,7 @@ a{color:inherit;text-decoration:none}
 .p5x .v span{font-weight:900;font-size:min(7vw,38px)}
 .p5x .v b{font-family:var(--en);font-weight:600;font-size:min(30vw,170px);line-height:.85}
 .p5x .s{font-weight:700;font-size:min(4.2vw,19px);margin-top:6px}
+.chip.nw{background:#1f7a4d;color:#fff}
 .chip.pt5{background:var(--red);color:#fff}
 .always{margin-top:12px;background:var(--teal-l);border-radius:14px;padding:12px 14px;font-weight:700;font-size:17px;color:var(--teal-d)}
 .always b{display:block;font-size:min(5.4vw,24px);color:var(--ink)}
@@ -150,7 +151,18 @@ a{color:inherit;text-decoration:none}
 .dcard.ended .btn:after{display:none}
 
 /* ---- 新規 ---- */
-.newlink{margin-top:16px;display:grid;grid-template-columns:52px 1fr 34px;align-items:center;gap:12px;background:#fff;border:3px solid #1f9a4a;border-radius:18px;padding:12px 14px;text-align:left}
+.newp{margin-top:16px;background:#1f7a4d;color:#fff;border-radius:22px;padding:16px 14px 14px;border:4px solid #f3d27a}
+.newp .top{display:flex;align-items:center;justify-content:center;gap:10px}
+.newp .wk{width:44px;height:auto;flex:none}
+.newp .t{font-weight:900;font-size:min(6.4vw,34px);white-space:nowrap}
+.newp .per{display:inline-block;margin-top:8px;background:#fff;color:#1f7a4d;border-radius:8px;padding:3px 12px;font-family:var(--en);font-weight:600;font-size:min(5vw,24px);white-space:nowrap}
+.newp .per small{font-family:var(--jp);font-weight:700;font-size:max(14px,.62em)}
+.newp .v{display:flex;align-items:center;justify-content:center;gap:6px;color:var(--butter);line-height:1;margin-top:8px}
+.newp .v span{font-weight:900;font-size:min(7.4vw,40px)}
+.newp .v b{font-family:var(--en);font-weight:600;font-size:min(32vw,180px);line-height:.85;letter-spacing:-.02em}
+.newp .btn{margin-top:12px;background:#fff;color:#1f7a4d}
+.newp .s{font-size:14px;margin-top:8px;color:#e5f3ea}
+.newlink{margin-top:10px;display:grid;grid-template-columns:52px 1fr 34px;align-items:center;gap:12px;background:#fff;border:3px solid #1f9a4a;border-radius:18px;padding:12px 14px;text-align:left}
 .newlink .wk{width:52px;height:auto}
 .newlink .t{font-weight:900;font-size:min(4.8vw,23px);line-height:1.3}
 .newlink .t small{display:block;font-weight:700;font-size:max(14px,min(3.8vw,17px));color:#1f9a4a}
@@ -369,6 +381,7 @@ body{background-color:#b8231b;background-image:
   .rail .rt{background:#fff;color:var(--red)}
   .rail .rt .off{color:var(--red)}
   .rail .mini-new{border-color:#fff}
+  .rail .mini-new .p20{font-family:var(--en);font-weight:600;font-size:30px;color:var(--red);margin:0 2px;vertical-align:-.1em}
   .rail .rcd{color:#fff}
 }
 
@@ -447,7 +460,7 @@ body{background-color:#b8231b;background-image:
     <a href="#calendar">おトクカレンダー</a>
     <a href="#p5">20日はポイント5倍</a>
     <a href="#dash">スタートダッシュクーポン</a>
-    <a href="#new">はじめての方へ</a>
+    <a href="#newp">新規の方ポイント20倍</a>
     <a href="#coupon">期間中のクーポン</a>
     <a href="#repeat">リピーターさまクーポン</a>
     <a href="#matome">まとめ買いクーポン</a>
@@ -467,10 +480,10 @@ body{background-color:#b8231b;background-image:
     <span class="go">商品ページへ</span>
   </a>
   <a class="rt" href="#dash"><p>スタートダッシュ<br>クーポン</p><span class="off" style="font-size:52px"><b>10</b><span class="off__u"><i class="p">%</i><i class="o">OFF</i></span></span><p class="dt">12.19 20:00〜23:59</p></a>
-  <a class="mini-new" data-new-url target="_blank" rel="noopener">
+  <a class="mini-new" href="#newp">
     <svg class="wk" viewBox="0 0 100 110" aria-hidden="true"><path d="M50 18 L4 2 L4 72 L50 106 Z" fill="#f6d21c" stroke="#fff" stroke-width="5" stroke-linejoin="round"/><path d="M50 18 L96 2 L96 72 L50 106 Z" fill="#1f9a4a" stroke="#fff" stroke-width="5" stroke-linejoin="round"/></svg>
-    <span class="t">当店をはじめてご利用の方へ</span>
-    <small>ご案内を見る</small>
+    <span class="t">新規の方限定<br><span style="white-space:nowrap">ポイント<b class="p20">20</b>倍</span></span>
+    <small>くわしく見る</small>
   </a>
   <p class="rcd" data-cd-mini></p>
 </aside>
@@ -482,7 +495,7 @@ body{background-color:#b8231b;background-image:
     <a class="top" href="https://www.rakuten.co.jp/cordy/">ショップトップ</a>
   </header>
   <div class="tape" aria-hidden="true"><div class="run" data-dup>
-    <span>楽天大感謝祭</span><i></i><span>コルディと選べる福袋</span><i></i><span>スタートダッシュクーポン10%OFF</span><i></i><span>20日は店内全品ポイント5倍</span><i></i><span>最大777円OFFクーポン</span><i></i><span>まとめ買いで最大10%OFF</span><i></i><span>人気のサプリ5%〜最大50%OFF</span><i></i><span>お試しセット580円</span><i></i>
+    <span>楽天大感謝祭</span><i></i><span>コルディと選べる福袋</span><i></i><span>スタートダッシュクーポン10%OFF</span><i></i><span>20日は店内全品ポイント5倍</span><i></i><span>新規の方限定ポイント20倍</span><i></i><span>最大777円OFFクーポン</span><i></i><span>まとめ買いで最大10%OFF</span><i></i><span>人気のサプリ5%〜最大50%OFF</span><i></i><span>お試しセット580円</span><i></i>
   </div></div>
 
   <section class="fv">
@@ -548,7 +561,7 @@ body{background-color:#b8231b;background-image:
     <div class="inner">
       <p class="lbl rv">おトクカレンダー</p>
       <h2 class="h2 rv">20日と23日がいちばんおトク</h2>
-      <div class="cal-sum rv"><span class="chip sd">19日 スタートダッシュクーポン</span><span class="chip pt5">20日 店内全品ポイント5倍</span><span class="chip mt">20日・23日 まとめ買いクーポン</span></div>
+      <div class="cal-sum rv"><span class="chip sd">19日 スタートダッシュクーポン</span><span class="chip pt5">20日 店内全品ポイント5倍</span><span class="chip mt">20日・23日 まとめ買いクーポン</span><span class="chip nw">新規の方 ポイント20倍</span></div>
       <details class="calx">
         <summary><span class="op">日ごとのおトクを見る</span><span class="cl">カレンダーを閉じる</span></summary>
         <div class="cal-list" data-cal></div>
@@ -559,7 +572,7 @@ body{background-color:#b8231b;background-image:
         <p class="v"><span>ポイント</span><b>5</b><span>倍</span></p>
         <p class="s">まとめ買いクーポンとも重なる日です</p>
       </a>
-      <div class="always rv"><b>期間中ずっと使えるクーポン</b>最大777円OFF・リピーターさま700円OFFまで</div>
+      <div class="always rv"><b>期間中ずっと</b>クーポン最大777円OFF・リピーターさま700円OFFまで・新規の方ポイント20倍</div>
     </div>
   </section>
 
@@ -580,6 +593,13 @@ body{background-color:#b8231b;background-image:
       <h2 class="h2 rv">期間中ずっと使えるクーポン</h2>
       <p class="cp-per">12.19<small>(土)</small>20:00 → 12.24<small>(木)</small>1:59</p>
 
+      <div class="newp rv" id="newp">
+        <div class="top"><svg class="wk" viewBox="0 0 100 110" aria-hidden="true"><path d="M50 18 L4 2 L4 72 L50 106 Z" fill="#f6d21c" stroke="#fff" stroke-width="5" stroke-linejoin="round"/><path d="M50 18 L96 2 L96 72 L50 106 Z" fill="#1f9a4a" stroke="#fff" stroke-width="5" stroke-linejoin="round"/></svg><p class="t">はじめてのお客さま限定</p></div>
+        <p class="per">12.19<small>(土)</small>20:00 → 12.24<small>(木)</small>1:59</p>
+        <p class="v"><span>ポイント</span><b>20</b><span>倍</span></p>
+        <a class="btn" href="https://event.rakuten.co.jp/incentive/ichiba/henbai/other/2026121920xeastarea" target="_blank" rel="noopener">キャンペーンページを見る</a>
+        <p class="s">※条件はキャンペーンページでご確認ください。</p>
+      </div>
       <a class="newlink rv" id="new" data-new-url target="_blank" rel="noopener"><svg class="wk" viewBox="0 0 100 110" aria-hidden="true"><path d="M50 18 L4 2 L4 72 L50 106 Z" fill="#f6d21c" stroke="#fff" stroke-width="5" stroke-linejoin="round"/><path d="M50 18 L96 2 L96 72 L50 106 Z" fill="#1f9a4a" stroke="#fff" stroke-width="5" stroke-linejoin="round"/></svg><span class="t">はじめてご利用の方へ<small>ご案内ページを見る</small></span><span class="go"></span></a>
 
       <h3 class="cp-h rv">どなたでも使えるクーポン</h3>
